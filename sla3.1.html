@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Proficiency Survey Results</title>
+    <!-- Tailwind CSS for basic styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for creating charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Chart.js plugin for displaying data labels -->
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+    <!-- Google Fonts for custom font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="css khảo sát.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-bold text-gray-900">STUDENT LANGUAGE DEVELOPMENT SURVEY</h1>
+            <p class="text-lg text-gray-600 mt-2">This survey had 20 participants.</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Question 1 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">1. How confident are you in using the target language in daily conversations?</h3>
+                <canvas id="confidenceChart"></canvas>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">2. Which best describes your ability to understand spoken or written texts in the target language?</h3>
+                <canvas id="understandingChart"></canvas>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">3. When communicating, how often do you use strategies such as asking for clarification, using gestures, or rephrasing?</h3>
+                <canvas id="strategiesChart"></canvas>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">4. How accurately do you think you can use grammar and vocabulary to express your ideas?</h3>
+                <canvas id="accuracyChart"></canvas>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">5. In which mode of communication do you feel strongest?</h3>
+                <canvas id="strongestSkillChart"></canvas>
+            </div>
+
+            <!-- Question 6 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">6. How well can you perform different language functions (e.g., asking and answering questions, narrating, describing, or expressing opinions)?</h3>
+                <canvas id="functionsChart"></canvas>
+            </div>
+            
+            <!-- Question 7 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">7. How comfortable are you using the language in different situations (e.g., classroom, social media, travel, work)?</h3>
+                <canvas id="comfortZoneChart"></canvas>
+            </div>
+
+            <!-- Question 8 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">8. How would you describe your ability to produce language (speaking or writing)?</h3>
+                <canvas id="productionChart"></canvas>
+            </div>
+
+            <!-- Question 9 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">9. How often do you consciously check or correct your grammar and pronunciation when using the language?</h3>
+                <canvas id="selfCorrectionChart"></canvas>
+            </div>
+            
+            <!-- Question 10 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">10. How well do you understand and use vocabulary that fits different contexts (e.g., formal vs. informal situations)?</h3>
+                <canvas id="vocabContextChart"></canvas>
+            </div>
+
+            <!-- Question 11 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">11. How aware are you of cultural differences when communicating in the target language (e.g., politeness, gestures, ways of addressing others)?</h3>
+                <canvas id="culturalAwarenessChart"></canvas>
+            </div>
+
+            <!-- Question 12 -->
+            <div class="chart-card bg-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-lg font-semibold mb-4 text-gray-700">12. What strategies do you plan to use to develop your linguistic system (grammar, vocabulary, and pronunciation)?</h3>
+                <canvas id="developmentStrategiesChart"></canvas>
+            </div>
+        </main>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="js khảo sát.js"></script>
+
+</body>
+</html>
